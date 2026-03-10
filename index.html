@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Surprise | [ANNIE]</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+    <div class="bg-pattern"></div>
+    <div class="bg-shimmer"></div>
+
+    <div class="card-container" id="cardContainer">
+        <div id="p1" class="page active">
+            <div class="crystal-facet"></div>
+            <img src="teddy2.png" alt="Teddy" class="teddy-img" width="300px">
+            <h1 class="crystal-text"> TARIRAY!</h1>
+            <p class="message">HAPPY BIRTHDAY ANNIE! <br>
+            </p>
+            <button onclick="nextPage(2)">💐💐💐</button>
+        </div>
+
+        <div id="p2" class="page upcoming">
+            <h2 class="Happy" style="color: rgb(253, 77, 186);">Happy Birthday Marianne!</h2>
+             <img src="annee.jpg" alt="ANEE" class="annie.img" width="200px">
+            <div class="message-box">
+                <p> 
+                 HAPPY BIRTHDAY MARIANNE <br> GOOD LUCK SA JOURNEY MO AND INGAT PALAGI LUV YAH!
+                </p>
+            </div>
+            <div class="ice-shards">🎀🎀🎀</div>
+            <button onclick="nextPage(3)">One More Thing...</button>
+        </div>
+
+        <div id="p3" class="page upcoming">
+            <img src="tokis2.jpg" alt="tokis2" class="tokis2 mini" width="300px" height="200px" >
+            <h1 class="crystal-text">   WISH WISH WISH </h1>
+            <button id="confettiBtn">TOKIS-AN 4EVER</button>
+            <button onclick="nextPage(1)" class="btn-restart">Replay</button>
+        </div>
+
+        <div class="nav-dots">
+            <div id="d1" class="dot active"></div>
+            <div id="d2" class="dot"></div>
+            <div id="d3" class="dot"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
